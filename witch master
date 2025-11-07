@@ -1,0 +1,377 @@
+* [33m9e6cd59[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32mmaster[m[33m)[m Verson 2
+* [33mc9cba6a[m Primer commit
+* [33m036796d[m[33m ([m[1;31morigin/main[m[33m)[m Version 1.19d
+* [33m706234e[m Version 1.19c
+* [33ma66e340[m Version 1.19b
+* [33m5e09d70[m Version 1.19 Primera version catalogo
+* [33m9be20bc[m Version 1.18
+* [33me27bbc0[m Version 1.17d
+* [33m03cdaaf[m Version 1.17c
+* [33m9a35fc2[m Version 1.17b
+* [33mc056f59[m Version 1.17
+* [33m649308f[m Version 1.16d
+* [33m00017d5[m Version 1.17 Agenda
+* [33mc46f2bf[m Version 1.16d
+* [33mf3a23f3[m Version 1.16c
+* [33m599c6f7[m Version 1.16
+* [33m919bada[m Version 1.16 Agenda
+* [33m6a09926[m Version 1.15 Mapa España y Perfil usuario
+* [33mf6cdcb8[m Version 1.15 Sin Backend Excel
+* [33m1f58f7f[m Version 1.15
+* [33mfc8db4e[m Version 1.14
+* [33m306f9c3[m Version 1.13b
+* [33ma49fb5f[m Version 1.13
+* [33mad6e2be[m Version 1.12n
+* [33m4de1339[m Version 1.12m
+* [33m4141198[m Version 1.12l
+* [33m88a5a2f[m Version 1.12k
+* [33m50a770c[m Version 1.12j
+* [33m0f82ab4[m Version 1.12i
+* [33mb11f939[m Version 1.12h
+* [33ma6d6137[m Version 1.12g
+* [33mf8612bf[m Version 1.12f
+* [33m8db7aed[m Version 1.12e
+* [33m446f5ed[m Version 1.12d
+* [33mf448266[m Version 1.12c
+* [33m20490c3[m Version 1.12b
+* [33m74952e8[m Version 1.12a
+* [33m5c00d6b[m Version 1.12
+* [33m90d5b28[m Version 1.12
+* [33me131015[m version 1.11.22
+* [33mb127a51[m version 1.11.21
+* [33mc4a0adb[m version 1.11.21
+* [33m3c93d68[m version 1.11.20
+* [33m45d9004[m version 1.11.19
+* [33mc9cc603[m version 1.11.18
+* [33mf6516c8[m 1.11.17
+* [33m2c3e66a[m 1.11.16
+* [33mf1c53c3[m version 1.11.16
+* [33m8b01905[m version 1.11.15
+* [33ma1bdf0d[m version 1.11.14
+* [33m2d87ec0[m version 1.11.13
+* [33me2a56b3[m version 1.11.12
+* [33m08db8b4[m version 1.11.11 parte4
+* [33mca2ed16[m version 1.11.11 parte3
+* [33m731e9c4[m version1.11.11
+*   [33m9c8faad[m version 1.11.11 from gerard02000/main
+[32m|[m[33m\[m  
+[32m|[m * [33mc1e7523[m version 1.11.11
+[32m|[m[32m/[m  
+*   [33m1da7eb7[m Version 1.11.10 from DavidSM14/main
+[34m|[m[35m\[m  
+[34m|[m * [33mb3d3dc2[m Version 1.11.10
+* [35m|[m [33m54cb86e[m Version 1.11.10 from DavidSM14/main
+[36m|[m[35m\[m[35m|[m 
+[36m|[m * [33m035d442[m Version 1.11.10
+* [1;31m|[m [33m5c3a0df[m Version 1.11.10 from DavidSM14/main
+[1;32m|[m[1;31m\[m[1;31m|[m 
+[1;32m|[m * [33m13dd9bc[m Version 1.11.10
+* [1;33m|[m [33m8d9845a[m Merge pull request #56 from DavidSM14/main
+[1;34m|[m[1;33m\[m[1;33m|[m 
+[1;34m|[m *   [33ma47ce8a[m Merge branch 'main' of https://github.com/DavidSM14/proyectoStockReact
+[1;34m|[m [1;36m|[m[1;34m\[m  
+[1;34m|[m [1;36m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[1;36m|[m   
+* [1;36m|[m   [33m51840ef[m Version 6.9.4.12 from DavidSM14/main
+[32m|[m[33m\[m [1;36m\[m  
+[32m|[m [33m|[m * [33m8deb11c[m Version 1.11.10
+[32m|[m [33m|[m[33m/[m  
+[32m|[m *   [33m067de1a[m Merge branch 'main' of https://github.com/DavidSM14/proyectoStockReact
+[32m|[m [34m|[m[32m\[m  
+[32m|[m [34m|[m[32m/[m  
+[32m|[m[32m/[m[34m|[m   
+* [34m|[m   [33mc40764c[m version 1.11.9.1  from gerard02000/main
+[36m|[m[1;31m\[m [34m\[m  
+[36m|[m * [34m|[m [33m82d538d[m version 1.11.9.1
+[36m|[m[36m/[m [34m/[m  
+* [34m|[m   [33m9e685b4[m Version 1.11.9.1 from DavidSM14/main
+[1;32m|[m[1;33m\[m [34m\[m  
+* [1;33m\[m [34m\[m   [33m532938e[m  Version 1.11.9 DavidSM14/main
+[1;34m|[m[1;35m\[m [1;33m\[m [34m\[m  
+* [1;35m\[m [1;33m\[m [34m\[m   [33m3165660[m Version 1.11.8 DavidSM14/main
+[1;36m|[m[31m\[m [1;35m\[m [1;33m\[m [34m\[m  
+[1;36m|[m [31m|[m [1;35m|[m [1;33m|[m * [33mb9fd5a0[m Version 6.9.4.12
+[1;36m|[m [31m|[m [1;35m|[m [1;33m|[m[1;33m/[m  
+[1;36m|[m [31m|[m [1;35m|[m * [33m801f5da[m Version 1.11.9.1
+[1;36m|[m [31m|[m [1;35m|[m[1;35m/[m  
+[1;36m|[m [31m|[m * [33m72eede2[m Version 1.11.9
+[1;36m|[m [31m|[m[31m/[m  
+[1;36m|[m *   [33me6dda29[m Merge branch 'main' of https://github.com/DavidSM14/proyectoStockReact
+[1;36m|[m [32m|[m[1;36m\[m  
+[1;36m|[m [32m|[m[1;36m/[m  
+[1;36m|[m[1;36m/[m[32m|[m   
+* [32m|[m   [33m407bcdf[m Version 1.11.7 DavidSM14/main
+[34m|[m[35m\[m [32m\[m  
+[34m|[m [35m|[m * [33m114b5a1[m Version 1.11.8
+[34m|[m [35m|[m[35m/[m  
+[34m|[m * [33ma4cb1ac[m Version 1.11.7
+[34m|[m[34m/[m  
+*   [33m912cf67[m version 1.11.6 from gerard02000/main
+[36m|[m[1;31m\[m  
+[36m|[m * [33md3cfc34[m version 1.11.6
+* [1;31m|[m [33mf3713c5[m version 1.11.5
+[1;32m|[m[1;31m\[m[1;31m|[m 
+[1;32m|[m * [33mb0a177a[m version 1.11.5
+* [1;33m|[m [33mdd0bd2d[m version 1.11.5 gerard02000/main
+[1;34m|[m[1;33m\[m[1;33m|[m 
+[1;34m|[m * [33m0bd1491[m version 1.11.5
+[1;34m|[m[1;34m/[m  
+*   [33ma2d4fa0[m version1.11.4 gerard02000/main
+[1;36m|[m[31m\[m  
+[1;36m|[m *   [33mc6d13e4[m Merge branch 'proyectoEmpresaGD:main' into main
+[1;36m|[m [32m|[m[1;36m\[m  
+[1;36m|[m [32m|[m[1;36m/[m  
+[1;36m|[m[1;36m/[m[32m|[m   
+* [32m|[m   [33m2e28daf[m Version 1.11.4 gerard02000/main
+[34m|[m[35m\[m [32m\[m  
+* [35m\[m [32m\[m   [33mdd64985[m version1.11.3 gerard02000/main
+[36m|[m[1;31m\[m [35m\[m [32m\[m  
+[36m|[m [1;31m|[m [35m|[m * [33m35e38e4[m version 1.11.4
+[36m|[m [1;31m|[m [35m|[m[35m/[m  
+[36m|[m [1;31m|[m * [33m7cd25df[m Version 1.11.4
+[36m|[m [1;31m|[m[1;31m/[m  
+[36m|[m *   [33m87ade51[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[36m|[m [1;32m|[m[36m\[m  
+[36m|[m [1;32m|[m[36m/[m  
+[36m|[m[36m/[m[1;32m|[m   
+* [1;32m|[m   [33meb3c032[m version 1.11.3 gerard02000/main
+[1;34m|[m[1;35m\[m [1;32m\[m  
+[1;34m|[m [1;35m|[m * [33m41cbd4c[m version 1.11.3
+[1;34m|[m [1;35m|[m[1;35m/[m  
+[1;34m|[m *   [33m41c67cc[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;34m|[m [1;36m|[m[1;34m\[m  
+[1;34m|[m [1;36m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[1;36m|[m   
+* [1;36m|[m   [33m5bf2d4d[m version1.11.3 gerard02000/main
+[32m|[m[33m\[m [1;36m\[m  
+[32m|[m [33m|[m * [33m41b463d[m version 1.11.3
+[32m|[m [33m|[m[33m/[m  
+[32m|[m *   [33mfa7772c[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[32m|[m [34m|[m[32m\[m  
+[32m|[m [34m|[m[32m/[m  
+[32m|[m[32m/[m[34m|[m   
+* [34m|[m   [33mebff378[m version1.11.3 gerard02000/main
+[36m|[m[1;31m\[m [34m\[m  
+[36m|[m [1;31m|[m * [33m510a82a[m version 1.11.3
+[36m|[m [1;31m|[m[1;31m/[m  
+[36m|[m *   [33m6465b67[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[36m|[m [1;32m|[m[36m\[m  
+[36m|[m [1;32m|[m[36m/[m  
+[36m|[m[36m/[m[1;32m|[m   
+* [1;32m|[m   [33m89a341e[m version 1.11.2 from gerard02000/main
+[1;34m|[m[1;35m\[m [1;32m\[m  
+[1;34m|[m [1;35m|[m * [33m66fbdcd[m version 1.11.2
+[1;34m|[m [1;35m|[m[1;35m/[m  
+[1;34m|[m *   [33m17bd763[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;34m|[m [1;36m|[m[1;34m\[m  
+[1;34m|[m [1;36m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[1;36m|[m   
+* [1;36m|[m   [33m72cab67[m version 1.11.1gerard02000/main
+[32m|[m[33m\[m [1;36m\[m  
+[32m|[m [33m|[m * [33mba891a0[m version 1.11.2
+[32m|[m [33m|[m[33m/[m  
+[32m|[m *   [33m36b85f4[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[32m|[m [34m|[m[32m\[m  
+[32m|[m [34m|[m[32m/[m  
+[32m|[m[32m/[m[34m|[m   
+* [34m|[m   [33me3cac92[m version 1.11 gerard02000/main
+[36m|[m[1;31m\[m [34m\[m  
+* [1;31m\[m [34m\[m   [33m9294fc6[m 1.10.8 gerard02000/main
+[1;32m|[m[1;33m\[m [1;31m\[m [34m\[m  
+[1;32m|[m [1;33m|[m [1;31m|[m * [33m6ca1092[m version 1.11.1
+[1;32m|[m [1;33m|[m [1;31m|[m[1;31m/[m  
+[1;32m|[m [1;33m|[m * [33m5fe2697[m version 1.11
+[1;32m|[m [1;33m|[m[1;33m/[m  
+[1;32m|[m *   [33m539cf67[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;32m|[m [1;34m|[m[1;32m\[m  
+[1;32m|[m [1;34m|[m[1;32m/[m  
+[1;32m|[m[1;32m/[m[1;34m|[m   
+* [1;34m|[m   [33mcd5d5c7[m version 1.10.7 gerard02000/main
+[1;36m|[m[31m\[m [1;34m\[m  
+[1;36m|[m [31m|[m * [33m65c83bf[m version 1.10.8
+[1;36m|[m [31m|[m[31m/[m  
+[1;36m|[m *   [33m6327b62[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;36m|[m [32m|[m[1;36m\[m  
+[1;36m|[m [32m|[m[1;36m/[m  
+[1;36m|[m[1;36m/[m[32m|[m   
+* [32m|[m   [33m1e6d4bb[m version 1.10.7 gerard02000/main
+[34m|[m[35m\[m [32m\[m  
+* [35m\[m [32m\[m   [33m0b0cb30[m version 1.10.7 gerard02000/main
+[36m|[m[1;31m\[m [35m\[m [32m\[m  
+[36m|[m [1;31m|[m [35m|[m * [33m3027d5f[m version 1.10.7
+[36m|[m [1;31m|[m [35m|[m[35m/[m  
+[36m|[m [1;31m|[m * [33mfe50dbe[m version 1.10.7
+[36m|[m [1;31m|[m[1;31m/[m  
+[36m|[m *   [33md2b2466[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[36m|[m [1;32m|[m[36m\[m  
+[36m|[m [1;32m|[m[36m/[m  
+[36m|[m[36m/[m[1;32m|[m   
+* [1;32m|[m   [33me277615[m version 1.10.7 gerard02000/main
+[1;34m|[m[1;35m\[m [1;32m\[m  
+[1;34m|[m [1;35m|[m * [33mfd1e320[m version 1.10.7
+[1;34m|[m [1;35m|[m[1;35m/[m  
+[1;34m|[m *   [33m314e711[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;34m|[m [1;36m|[m[1;34m\[m  
+[1;34m|[m [1;36m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[1;36m|[m   
+* [1;36m|[m   [33m36f624e[m version 1.10.7 gerard02000/main
+[32m|[m[33m\[m [1;36m\[m  
+[32m|[m [33m|[m * [33mf10b93a[m version1.10.7
+[32m|[m [33m|[m[33m/[m  
+[32m|[m *   [33m428a033[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[32m|[m [34m|[m[32m\[m  
+[32m|[m [34m|[m[32m/[m  
+[32m|[m[32m/[m[34m|[m   
+* [34m|[m   [33m01e8bfa[m version 1.10.7  gerard02000/main
+[36m|[m[1;31m\[m [34m\[m  
+[36m|[m [1;31m|[m * [33m4886f8a[m version 1.10.7
+[36m|[m [1;31m|[m[1;31m/[m  
+[36m|[m *   [33m339cc3d[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[36m|[m [1;32m|[m[36m\[m  
+[36m|[m [1;32m|[m[36m/[m  
+[36m|[m[36m/[m[1;32m|[m   
+* [1;32m|[m   [33mc82057d[m version1.10.7 gerard02000/main
+[1;34m|[m[1;35m\[m [1;32m\[m  
+[1;34m|[m [1;35m|[m * [33m71766ec[m version1.10.7
+[1;34m|[m [1;35m|[m[1;35m/[m  
+[1;34m|[m * [33mb11431c[m version1.10.7
+[1;34m|[m[1;34m/[m  
+*   [33m68d3230[m 1.10.6 from gerard02000/main
+[1;36m|[m[31m\[m  
+[1;36m|[m *   [33m3520c11[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;36m|[m [32m|[m[1;36m\[m  
+[1;36m|[m [32m|[m[1;36m/[m  
+[1;36m|[m[1;36m/[m[32m|[m   
+* [32m|[m   [33m9c02d89[m version 1.10.5 gerard02000/main
+[34m|[m[35m\[m [32m\[m  
+[34m|[m [35m|[m * [33m85eeede[m 1.10.6
+[34m|[m [35m|[m[35m/[m  
+[34m|[m *   [33ma5a4f41[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[34m|[m [36m|[m[34m\[m  
+[34m|[m [36m|[m[34m/[m  
+[34m|[m[34m/[m[36m|[m   
+* [36m|[m   [33m1d10698[m version 1.10.4 from gerard02000/main
+[1;32m|[m[1;33m\[m [36m\[m  
+[1;32m|[m [1;33m|[m * [33m46828e4[m version 1.10.5
+[1;32m|[m [1;33m|[m[1;33m/[m  
+[1;32m|[m * [33mbe6dfb1[m version 1.10.4
+[1;32m|[m[1;32m/[m  
+*   [33mc8a6162[m version 1.10.3 from gerard02000/main
+[1;34m|[m[1;35m\[m  
+[1;34m|[m *   [33mbd865bb[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;34m|[m [1;36m|[m[1;34m\[m  
+[1;34m|[m [1;36m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[1;36m|[m   
+* [1;36m|[m   [33md5559a7[m version1.10.2 gerard02000/main
+[32m|[m[33m\[m [1;36m\[m  
+[32m|[m [33m|[m * [33m0f95dc2[m version 1.10.3
+[32m|[m [33m|[m[33m/[m  
+[32m|[m * [33m1033195[m version1.10.2
+[32m|[m[32m/[m  
+*   [33m7c1f8c6[m version 1.10.1 from gerard02000/main
+[34m|[m[35m\[m  
+[34m|[m *   [33m9b50959[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[34m|[m [36m|[m[34m\[m  
+[34m|[m [36m|[m[34m/[m  
+[34m|[m[34m/[m[36m|[m   
+* [36m|[m   [33mdb906e0[m version 1.10  gerard02000/main
+[1;32m|[m[1;33m\[m [36m\[m  
+[1;32m|[m [1;33m|[m * [33m079d389[m version 1.10.1
+[1;32m|[m [1;33m|[m[1;33m/[m  
+[1;32m|[m * [33m39674c0[m version 1.10
+[1;32m|[m[1;32m/[m  
+* [33mc5aa09f[m version 1.9.4.3
+* [33m395ac09[m version 1.9.4.2
+* [33md484329[m version 1.9.4.1
+* [33m5406502[m version 1.9.4
+* [33m862e844[m version 1.9.3.6
+* [33ma5affd7[m version 1.9.3.5
+* [33m659ce3b[m version 1.9.3.4
+* [33m38693c6[m version 1.9.3.3
+* [33mcc555e5[m version 1.9.3.2
+* [33m3ac1418[m version 1.9.3.1
+* [33m087e339[m version 1.9.4
+* [33m5f42994[m version 1.9.3
+* [33m8517f9d[m version1.9.2
+* [33mac9d3c5[m version 1.9.1
+* [33mc228a89[m version 1.9
+* [33m5399b69[m version 1.8.9
+* [33m198b51f[m version 1.8.8 definitiva
+* [33m2153dd9[m  version 1.8.8
+* [33m733f7f3[m version 1.8.8
+*   [33m1f46fca[m verion 1.8.8 DavidSM14/main
+[1;34m|[m[1;35m\[m  
+[1;34m|[m * [33m5f44696[m verion 1.8.8
+[1;34m|[m[1;34m/[m  
+* [33m4d4fa9a[m version 1.8.5
+* [33mfd8ce72[m version 1.8.5
+* [33mb887450[m version 1.8.5
+* [33m7ed77a3[m version 1.8.4
+*   [33m5c40a4f[m version 1.8.3 DavidSM14/main
+[1;36m|[m[31m\[m  
+[1;36m|[m * [33m5240c3b[m version 1.8.3
+[1;36m|[m[1;36m/[m  
+* [33ma8e7152[m version 1.8.3
+* [33md64f6a1[m  version 1.8.2
+* [33m6da7493[m 1.8.2 version prueba fichar
+* [33ma6c6b83[m version 1.8.1
+*   [33m8a4f4b4[m version 1.8.1 DavidSM14/main
+[32m|[m[33m\[m  
+[32m|[m * [33mab0b404[m version 1.8.1
+[32m|[m[32m/[m  
+* [33ma3016c8[m version 1.8
+* [33m1a9358c[m version 1.7.9
+* [33mcf00678[m version 1.7.9
+* [33m18dc00a[m version 1.7.8
+*   [33mf970db2[m version 1.7.8 DavidSM14/main
+[34m|[m[35m\[m  
+[34m|[m * [33m3c420bb[m version 1.7.8
+[34m|[m[34m/[m  
+* [33m7f3ec2a[m version 1.7.8
+*   [33m9243202[m version 1.7.7 DavidSM14/main
+[36m|[m[1;31m\[m  
+[36m|[m * [33m41b3527[m version 1.7.7
+[36m|[m[36m/[m  
+*   [33mb6c926f[m Merge pull request #17 from gerard02000/main version1.7.6
+[1;32m|[m[1;33m\[m  
+[1;32m|[m *   [33m0450ed4[m Merge branch 'main' of https://github.com/gerard02000/proyectoStockReact
+[1;32m|[m [1;34m|[m[1;32m\[m  
+[1;32m|[m [1;34m|[m[1;32m/[m  
+[1;32m|[m[1;32m/[m[1;34m|[m   
+* [1;34m|[m   [33m5389b8b[m Merge pull request #16 from gerard02000/main version 1.7.5
+[1;36m|[m[31m\[m [1;34m\[m  
+[1;36m|[m [31m|[m * [33m9edbb9b[m version 1.7.6
+[1;36m|[m [31m|[m[31m/[m  
+[1;36m|[m * [33m22e8da1[m version 1.7.5
+[1;36m|[m[1;36m/[m  
+*   [33mae85199[m version 1.7.4 DavidSM14/main
+[32m|[m[33m\[m  
+[32m|[m * [33m4b3e428[m version 1.7.4
+* [33m|[m [33mff330dd[m version 1.7.4 DavidSM14/main
+[34m|[m[33m\[m[33m|[m 
+[34m|[m * [33med51e7d[m version 1.7.4
+* [35m|[m [33m963d6bb[m version 1.7.3 DavidSM14/main
+[36m|[m[35m\[m[35m|[m 
+[36m|[m * [33mc486019[m version 2.7.4
+[36m|[m[36m/[m  
+*   [33mdb94b0c[m Merge pull request #12 from gerard02000/main
+[1;32m|[m[1;33m\[m  
+[1;32m|[m * [33m4f3cd37[m version1.7.2
+[1;32m|[m[1;32m/[m  
+* [33m01e12a0[m version1.7.1
+* [33m3a51eb6[m version1.7
+*   [33m87756cd[m version 1.7 DavidSM14/main
+[1;34m|[m[1;35m\[m  
+[1;34m|[m * [33m63bf4d5[m version 1.6.1
+[1;34m|[m * [33m3dd6563[m version 1.8
+[1;34m|[m[1;34m/[m  
+* [33m93ed6e2[m version 1.6
+*   [33m3b4d3d3[m Merge pull request #10 from gerard02000/main
+[1;36m|[m[31m\[m  
+[1;36m|[m * [33m6d89049[m version1.6
+[1;36m|[m * [33m7e62759[m version 1.6
+[1;36m|[m[1;36m/[m  
+*   [33mff8ca63[m Merge pull request #9 from gerard02000/main version 1.5
+[32m|[m[33m\[m  
+[32m|[m * [33m86792a9[m version 1.5
+[32m|[m[32m/[m  

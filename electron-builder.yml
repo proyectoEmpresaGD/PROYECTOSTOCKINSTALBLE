@@ -1,0 +1,36 @@
+appId: com.cjmw.proyectostock
+productName: ProyectoStock
+
+directories:
+  output: release
+
+files:
+  - dist/**
+  - electron-main.js
+  - package.json
+
+extraResources:
+  - from: server/
+    to: server/
+  - from: node.exe
+    to: node.exe
+  - from: extra/
+    to: extra/
+
+asar: true
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: ProyectoStock
+  runAfterFinish: true
+  include: extra/install-backend.nsh
